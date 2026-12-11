@@ -8,7 +8,7 @@ Install dependencies and start the web app:
 
 ```powershell
 pip install -r requirements.txt
-python app.py
+py app.py
 ```
 
 Open <http://127.0.0.1:5000>. The frontend is served by Flask and uses Vue, Vue Router, Bootstrap, Axios, and Chart.js from CDNs.
@@ -36,9 +36,9 @@ Only Trekkers can self-register via `/register`. Staff accounts are created excl
 
 The admin account is created only when the database has no admin:
 
-- Fresh-database defaults: `admin@tma.com` / `admin123`
+- Fresh-database defaults: `admin@tma.local` / `admin123`
 - Override with `ADMIN_EMAIL` and `ADMIN_PASSWORD`
-- The existing workspace database has `admin@tma.local`; startup does not replace an existing admin or reset its password.
+- The existing workspace admin email is synchronized to `ADMIN_EMAIL` or `admin@tma.local` at startup.
 
 These are development/demo credentials. Use strong, private values and secret keys outside local development.
 

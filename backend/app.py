@@ -173,7 +173,7 @@ def create_app(config_class=Config):
             )
             db.session.commit()
 
-        admin_email = os.environ.get("ADMIN_EMAIL", "admin@tma.com").strip().lower()
+        admin_email = os.environ.get("ADMIN_EMAIL", "admin@tma.local").strip().lower()
         admin_pass = os.environ.get("ADMIN_PASSWORD", "admin123")
         existing_admin = User.query.filter_by(role="admin").first()
         if not existing_admin:
@@ -188,6 +188,9 @@ def create_app(config_class=Config):
             )
             admin.set_password(admin_pass)
             db.session.add(admin)
+            db.session.commit()
+        elif existing_admin.email.lower() != admin_email:
+            existing_admin.email = admin_email
             db.session.commit()
 
         if not BootstrapState.query.filter_by(key=DEMO_ACCOUNT_SEED_KEY).first():

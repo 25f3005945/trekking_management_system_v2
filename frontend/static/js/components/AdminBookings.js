@@ -6,7 +6,6 @@ const AdminBookings = {
           <h3 class="fw-bold text-black mb-0">System Bookings Ledger</h3>
           <p class="text-muted-tma small mb-0">Master record of all trek registrations, participants, and trip states</p>
         </div>
-        <button class="btn btn-tma-beige btn-sm" @click="loadBookings"><i class="bi bi-arrow-clockwise me-1"></i> Refresh</button>
       </div>
 
       <div class="card card-tma p-3 mb-4">

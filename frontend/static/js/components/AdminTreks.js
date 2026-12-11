@@ -16,7 +16,6 @@ const AdminTreks = {
           </div>
           <div class="col-md-4 text-md-end">
             <span class="text-muted-tma small align-middle me-2">Showing {{ treks.length }} routes</span>
-            <button class="btn btn-tma-beige btn-sm" @click="loadTreks"><i class="bi bi-arrow-clockwise"></i> Refresh</button>
           </div>
         </div>
       </div>
