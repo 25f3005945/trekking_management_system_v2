@@ -32,7 +32,7 @@ Sign in using either the username or email shown below.
 | Trekker | Sita Sharma | `sita` | `sita@trek.local` | `trek123` |
 | Trekker | Ankit Verma | `ankit` | `ankit@trek.local` | `trek123` |
 
-Staff demo accounts are pre-approved. New registrations can choose Trekker or Staff; trekker accounts are active immediately, while staff accounts must be approved by an admin in **Manage Staff** before they can sign in.
+Only Trekkers can self-register via `/register`. Staff accounts are created exclusively by the Admin in **Manage Staff**, and Admin accounts cannot be registered via the UI or API.
 
 The admin account is created only when the database has no admin:
 
